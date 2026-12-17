@@ -13,4 +13,4 @@ jobs:
 
       - name: Check project files
         run: |
-          unzip -l QuestLegTracker_Starter(1).zip
+          unzip -l "QuestLegTracker_Starter(1).zip"
